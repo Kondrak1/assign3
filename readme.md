@@ -1,7 +1,5 @@
 # Art API test links
 
-Start the API on port `8080`, then open a link to test each API request:
-
 - All paintings - (https://assign3-v7x9.onrender.com/api/paintings)
 - Painting 433 - (https://assign3-v7x9.onrender.com/api/painting/433)
 - Nonexistent painting - (https://assign3-v7x9.onrender.com/api/painting/43374534856)
